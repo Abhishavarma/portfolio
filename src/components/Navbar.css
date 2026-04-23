@@ -1,0 +1,48 @@
+/* NAVBAR CONTAINER */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 18px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: black;
+  z-index: 1000;
+}
+
+/* LEFT LOGO */
+.logo {
+  color: white;
+  font-family: monospace;
+  font-size: 18px;
+}
+
+/* RIGHT MENU — 🔥 THIS FIXES VERTICAL ISSUE */
+.navbar ul {
+  display: flex;              /* 🔥 makes horizontal */
+  flex-direction: row;        /* 🔥 ensures row */
+  gap: 30px;
+  list-style: none;           /* 🔥 removes bullets */
+  margin: 0;
+  padding: 0;
+}
+
+/* EACH ITEM */
+.navbar li {
+  color: #ccc;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+/* HOVER */
+.navbar li:hover {
+  color: white;
+}
+
+/* ACTIVE (RED) */
+.navbar li.active {
+  color: red;
+  font-weight: 600;
+}
